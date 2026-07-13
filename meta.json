@@ -1,0 +1,25 @@
+{
+  "num": 55,
+  "title": "Virtual Symptom Analyzer",
+  "concept": "Predictive health analytics teaching demo",
+  "summary": "Map typed symptoms to general categories and always advise seeing a doctor.",
+  "kind": "health",
+  "labels": [
+    "cold",
+    "allergy",
+    "stomach",
+    "skin",
+    "unknown"
+  ],
+  "demo_map": {
+    "cold": "Possible cold-like category",
+    "allergy": "Possible allergy-like category",
+    "stomach": "Possible stomach-care category",
+    "skin": "Possible skin-care category",
+    "unknown": "Unclear - ask a doctor"
+  },
+  "range": [
+    1,
+    9
+  ]
+}
